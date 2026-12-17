@@ -1,16 +1,86 @@
-# React + Vite
+# TaskFlow ✦
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task management app built with React and Redux Toolkit. Add, edit, complete, and delete tasks, with changes saved in your browser using localStorage.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add and edit tasks
+- Mark tasks as completed
+- Filter by All, Active, or Completed
+- View total, active, and completed task counts
+- Delete individual tasks or clear all completed tasks
+- Get feedback through toast notifications
+- Keep tasks after refreshing the page
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Redux Toolkit
+- React Redux
+- Vite
+- CSS
+- Browser localStorage
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js and npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Satkaran-Singh/taskflow.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd taskflow
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in the terminal.
+
+## Usage
+
+1. Enter a task and select **Add Task**.
+2. Select **Edit** to change a task, then select **Update Task** to save it. Select **Cancel** to discard your changes.
+3. Select **Done** to mark a task as completed.
+4. Use the filter buttons to switch between All, Active, and Completed tasks.
+5. Select **Delete** to remove a task, or **Clear Completed** to remove all completed tasks.
+
+Tasks are saved in the current browser. They are not synced across devices or shared with other users.
+
+## Production Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the build locally:
+
+```bash
+npm run preview
+```
+
+
+## Author
+
+Satkaran Singh
